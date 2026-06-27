@@ -1,0 +1,9 @@
+---
+lighthouse_repo: "https://github.com/VKCOM/lighthouse.git"
+lighthouse_branch: "master"
+lighthouse_path: "/usr/share/nginx/lighthouse"
+listen_port: 80
+server_name: "_"
+clickhouse_host: "localhost"
+clickhouse_port: 8123
+# defaults file for lighthouse-role

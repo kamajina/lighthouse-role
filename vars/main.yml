@@ -1,0 +1,5 @@
+---
+lighthouse_dependencies:
+  - git
+  - nginx
+# vars file for lighthouse-role

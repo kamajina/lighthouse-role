@@ -1,0 +1,14 @@
+server {
+    listen {{ listen_port }};
+    server_name {{ server_name }};
+    root {{ lighthouse_path }};
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location /api/ {
+        proxy_pass http://{{ clickhouse_host }}:{{ clickhouse_port }}/;
+    }
+}

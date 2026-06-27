@@ -1,0 +1,6 @@
+---
+- name: Restart nginx
+  ansible.builtin.systemd:
+    name: nginx
+    state: restarted
+# handlers file for lighthouse-role
